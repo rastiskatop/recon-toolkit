@@ -1,0 +1,17 @@
+{
+  "GitHub": "https://github.com/{}",
+  "Twitter/X": "https://x.com/{}",
+  "Instagram": "https://www.instagram.com/{}/",
+  "Reddit": "https://www.reddit.com/user/{}/",
+  "TikTok": "https://www.tiktok.com/@{}",
+  "Telegram": "https://t.me/{}",
+  "Steam": "https://steamcommunity.com/id/{}",
+  "Twitch": "https://www.twitch.tv/{}",
+  "Pinterest": "https://www.pinterest.com/{}/",
+  "Facebook": "https://www.facebook.com/{}",
+  "Medium": "https://medium.com/@{}",
+  "DevTo": "https://dev.to/{}",
+  "GitLab": "https://gitlab.com/{}",
+  "SoundCloud": "https://soundcloud.com/{}",
+  "Spotify": "https://open.spotify.com/user/{}"
+}
